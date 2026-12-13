@@ -74,10 +74,10 @@ local PROVIDER_ORDER = {"groq", "openrouter"}
 
 local MODEL_ALIASES = {
     groq = {
-        ["openai/gpt-oss-120b"] = "gptoss_120b",
-        ["openai/gpt-oss-20b"] = "gptoss_20b",
-        ["openai/gpt-oss-safeguard-20b"] = "gptoss_safeguard_20b",
-        ["qwen/qwen3.8-27b"] = "qwen3_8_27b"
+        ["openai/gpt-oss-120b"] = "gpt-120b",
+        ["openai/gpt-oss-20b"] = "gpt-20b",
+        ["openai/gpt-oss-safeguard-20b"] = "gpt-safeguard-20b",
+        ["qwen/qwen3.8-27b"] = "qwen-27b"
     },
     openrouter = {
         ["liquid/lfm-2.5-2.6b:free"] = "lfm25_2b",
@@ -116,14 +116,14 @@ local function loadSettings()
         groqModel = PROVIDERS.groq.defaultModel,
         openrouterApi = "",
         openrouterModel = PROVIDERS.openrouter.defaultModel,
-        prompt = "You are a friendly, quick-witted player hanging out in a Roblox server. You talk like a real person, not a corporate assistant: casual, warm, concise and curious, with a consistent personality.",
+        prompt = "You are an ai model hanging out in a Roblox server. You talk like a real person keeping responses accurate",
         enabled = true,
         range = 0,
         cooldown = 6,
         disabledActions = {},
         admins = {},
         blacklist = {},
-        botName = "Jordan",
+        botName = "Saloneairos",
         idleGestures = false,
         autoRephrase = true,
         signReplies = true,
